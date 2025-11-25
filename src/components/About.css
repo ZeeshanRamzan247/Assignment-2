@@ -1,0 +1,132 @@
+/* ----- ABOUT SECTION ----- */
+
+.about {
+    padding: 4rem 0;
+    background: #ffffff;
+}
+
+.container {
+    width: 85%;
+    margin: auto;
+}
+
+/* Heading */
+.about-heading {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #1e293b;
+    display: inline-block;
+    padding: 0.4rem 1rem;
+    background: #e0ecff;
+    border-left: 6px solid #ff4e50;
+    margin-bottom: 1.5rem;
+}
+
+/* Description text */
+.text-gray {
+    color: #444;
+    line-height: 1.6;
+    max-width: 90%;
+    margin-bottom: 2rem;
+}
+
+/* ----- LISTS ----- */
+.about-wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.about-wrapper ul {
+    list-style: none;
+}
+
+.about-wrapper ul li {
+    margin-bottom: 1rem;
+    padding-left: 1.5rem;
+    position: relative;
+    font-size: 1.1rem;
+}
+
+.about-wrapper ul li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #ff4e50;
+    font-size: 1.1rem;
+}
+
+/* ----- COUNTS SECTION ----- */
+.counts {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin: 3rem 0;
+}
+
+.count-item span {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #ff4e50;
+}
+
+.count-item p {
+    font-size: 1.1rem;
+    margin-top: 0.3rem;
+    color: #333;
+}
+
+/* ----- CTA BANNER ----- */
+.cta-banner {
+    margin-top: 4rem;
+    background: linear-gradient(to right, #ff4e50, #f76b6a);
+    padding: 2rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px;
+    color: #fff;
+}
+
+.cta-line {
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.btn-cta {
+    padding: 1rem 2rem;
+    background: #fff;
+    color: #ff4e50;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 4px;
+    border: 3px solid white;
+    transition: 0.3s;
+}
+
+.btn-cta:hover {
+    background: transparent;
+    color: #fff;
+}
+
+/* ----- RESPONSIVE ----- */
+@media (max-width: 768px) {
+    .about-wrapper {
+        flex-direction: column;
+        text-align: left;
+    }
+
+    .counts {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .cta-banner {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.5rem;
+    }
+}
